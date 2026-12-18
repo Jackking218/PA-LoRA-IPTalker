@@ -13,12 +13,12 @@ venv/
 *.wav
 *.tar.gz
 *.zip
-datasets/
-data/
-third_party/
-weights/
-runs/
-mos_blind_eval/videos/
+/datasets/
+/data/
+/third_party/
+/weights/
+/runs/
+/mos_blind_eval/videos/
 
 # Logs & OS junk
 *.log
