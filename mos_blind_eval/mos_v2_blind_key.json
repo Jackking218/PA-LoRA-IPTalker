@@ -1,0 +1,350 @@
+{
+  "experiment": "EXP-20261216-01",
+  "generated_at": "2026-12-17T10:09:11+08:00",
+  "cohort_policy": "Single homogeneous external blind panel (target N >= 8-10; strictly no internal/pilot mixing)",
+  "arms": [
+    "wav2lip_256",
+    "musetalk_v15",
+    "arm0_frozen_orig",
+    "pa_lora_v2_s456"
+  ],
+  "n_questions": 24,
+  "questions": [
+    {
+      "qid": "Q01",
+      "clip_id": "2hs-yt-Pmk0_0",
+      "ytb_id": "2hs-yt-Pmk0",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 52.18,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "pa_lora_v2_s456",
+        "C": "musetalk_v15",
+        "D": "wav2lip_256"
+      }
+    },
+    {
+      "qid": "Q02",
+      "clip_id": "1zzQuzIeWHw_2",
+      "ytb_id": "1zzQuzIeWHw",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 45.31,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "wav2lip_256",
+        "C": "musetalk_v15",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q03",
+      "clip_id": "14Qt0DBJPIA_0",
+      "ytb_id": "14Qt0DBJPIA",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 49.31,
+      "label_to_arm": {
+        "A": "musetalk_v15",
+        "B": "pa_lora_v2_s456",
+        "C": "wav2lip_256",
+        "D": "arm0_frozen_orig"
+      }
+    },
+    {
+      "qid": "Q04",
+      "clip_id": "-7mzQx0ebqk_3",
+      "ytb_id": "-7mzQx0ebqk",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 45.27,
+      "label_to_arm": {
+        "A": "wav2lip_256",
+        "B": "musetalk_v15",
+        "C": "arm0_frozen_orig",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q05",
+      "clip_id": "3K87MAKSFUM_0",
+      "ytb_id": "3K87MAKSFUM",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 51.88,
+      "label_to_arm": {
+        "A": "wav2lip_256",
+        "B": "musetalk_v15",
+        "C": "arm0_frozen_orig",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q06",
+      "clip_id": "3pRMDaTNRbA_0",
+      "ytb_id": "3pRMDaTNRbA",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 57.89,
+      "label_to_arm": {
+        "A": "pa_lora_v2_s456",
+        "B": "musetalk_v15",
+        "C": "arm0_frozen_orig",
+        "D": "wav2lip_256"
+      }
+    },
+    {
+      "qid": "Q07",
+      "clip_id": "4qseBKnxIpQ_1",
+      "ytb_id": "4qseBKnxIpQ",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 46.96,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "musetalk_v15",
+        "C": "wav2lip_256",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q08",
+      "clip_id": "4Bf5DJV8glE_8",
+      "ytb_id": "4Bf5DJV8glE",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 56.24,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "pa_lora_v2_s456",
+        "C": "wav2lip_256",
+        "D": "musetalk_v15"
+      }
+    },
+    {
+      "qid": "Q09",
+      "clip_id": "2K7LdYM8Yag_1",
+      "ytb_id": "2K7LdYM8Yag",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 54.57,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "musetalk_v15",
+        "C": "wav2lip_256",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q10",
+      "clip_id": "2sxWzPDcvdI_5",
+      "ytb_id": "2sxWzPDcvdI",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 47.92,
+      "label_to_arm": {
+        "A": "musetalk_v15",
+        "B": "arm0_frozen_orig",
+        "C": "pa_lora_v2_s456",
+        "D": "wav2lip_256"
+      }
+    },
+    {
+      "qid": "Q11",
+      "clip_id": "2Q5t_5QD6xc_1",
+      "ytb_id": "2Q5t_5QD6xc",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 53.4,
+      "label_to_arm": {
+        "A": "musetalk_v15",
+        "B": "arm0_frozen_orig",
+        "C": "wav2lip_256",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q12",
+      "clip_id": "4331uXY0nxA_0",
+      "ytb_id": "4331uXY0nxA",
+      "group": "extreme_yaw_active",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 50.08,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "musetalk_v15",
+        "C": "wav2lip_256",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q13",
+      "clip_id": "-YJ3KwbSr4I_2",
+      "ytb_id": "-YJ3KwbSr4I",
+      "group": "mid_pose_dark_dyn",
+      "bucket": "30_45",
+      "p90_abs_yaw": 40.53,
+      "label_to_arm": {
+        "A": "musetalk_v15",
+        "B": "arm0_frozen_orig",
+        "C": "pa_lora_v2_s456",
+        "D": "wav2lip_256"
+      }
+    },
+    {
+      "qid": "Q14",
+      "clip_id": "-YaPh7shnWQ_3",
+      "ytb_id": "-YaPh7shnWQ",
+      "group": "mid_pose_dark_dyn",
+      "bucket": "30_45",
+      "p90_abs_yaw": 42.17,
+      "label_to_arm": {
+        "A": "musetalk_v15",
+        "B": "wav2lip_256",
+        "C": "arm0_frozen_orig",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q15",
+      "clip_id": "-G3XuOnmrsQ_0",
+      "ytb_id": "-G3XuOnmrsQ",
+      "group": "mid_pose_dark_dyn",
+      "bucket": "30_45",
+      "p90_abs_yaw": 33.95,
+      "label_to_arm": {
+        "A": "wav2lip_256",
+        "B": "musetalk_v15",
+        "C": "pa_lora_v2_s456",
+        "D": "arm0_frozen_orig"
+      }
+    },
+    {
+      "qid": "Q16",
+      "clip_id": "0CYdSfhwWVY_1",
+      "ytb_id": "0CYdSfhwWVY",
+      "group": "mid_pose_dark_dyn",
+      "bucket": "30_45",
+      "p90_abs_yaw": 38.33,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "pa_lora_v2_s456",
+        "C": "wav2lip_256",
+        "D": "musetalk_v15"
+      }
+    },
+    {
+      "qid": "Q17",
+      "clip_id": "-SbAEqpzunM_1",
+      "ytb_id": "-SbAEqpzunM",
+      "group": "near_frontal_hdtf",
+      "bucket": "le_15",
+      "p90_abs_yaw": 8.99,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "pa_lora_v2_s456",
+        "C": "wav2lip_256",
+        "D": "musetalk_v15"
+      }
+    },
+    {
+      "qid": "Q18",
+      "clip_id": "-WqOlBumQZg_1",
+      "ytb_id": "-WqOlBumQZg",
+      "group": "near_frontal_hdtf",
+      "bucket": "le_15",
+      "p90_abs_yaw": 14.15,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "musetalk_v15",
+        "C": "wav2lip_256",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q19",
+      "clip_id": "hdtf_BobCorker",
+      "ytb_id": "hdtf_BobCorker",
+      "group": "near_frontal_hdtf",
+      "bucket": "hdtf_holdout",
+      "p90_abs_yaw": 21.59,
+      "label_to_arm": {
+        "A": "wav2lip_256",
+        "B": "arm0_frozen_orig",
+        "C": "musetalk_v15",
+        "D": "pa_lora_v2_s456"
+      }
+    },
+    {
+      "qid": "Q20",
+      "clip_id": "hdtf_BobGoodlatte0",
+      "ytb_id": "hdtf_BobGoodlatte",
+      "group": "near_frontal_hdtf",
+      "bucket": "hdtf_holdout",
+      "p90_abs_yaw": 19.63,
+      "label_to_arm": {
+        "A": "pa_lora_v2_s456",
+        "B": "wav2lip_256",
+        "C": "arm0_frozen_orig",
+        "D": "musetalk_v15"
+      }
+    },
+    {
+      "qid": "Q21",
+      "clip_id": "CA01_01sTwZswamc_0",
+      "ytb_id": "01sTwZswamc",
+      "group": "cross_audio_gt45",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 49.82,
+      "label_to_arm": {
+        "A": "arm0_frozen_orig",
+        "B": "pa_lora_v2_s456",
+        "C": "musetalk_v15",
+        "D": "wav2lip_256"
+      }
+    },
+    {
+      "qid": "Q22",
+      "clip_id": "CA02_04FOhY5VTfY_1",
+      "ytb_id": "04FOhY5VTfY",
+      "group": "cross_audio_gt45",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 50.4,
+      "label_to_arm": {
+        "A": "pa_lora_v2_s456",
+        "B": "wav2lip_256",
+        "C": "arm0_frozen_orig",
+        "D": "musetalk_v15"
+      }
+    },
+    {
+      "qid": "Q23",
+      "clip_id": "CA05_2T5hTUMgzpo_7",
+      "ytb_id": "2T5hTUMgzpo",
+      "group": "cross_audio_gt45",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 52.54,
+      "label_to_arm": {
+        "A": "pa_lora_v2_s456",
+        "B": "wav2lip_256",
+        "C": "musetalk_v15",
+        "D": "arm0_frozen_orig"
+      }
+    },
+    {
+      "qid": "Q24",
+      "clip_id": "CA06_2VXcBIXh2dY_2",
+      "ytb_id": "2VXcBIXh2dY",
+      "group": "cross_audio_gt45",
+      "bucket": "gt_45",
+      "p90_abs_yaw": 49.72,
+      "label_to_arm": {
+        "A": "pa_lora_v2_s456",
+        "B": "musetalk_v15",
+        "C": "wav2lip_256",
+        "D": "arm0_frozen_orig"
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "experiment": "EXP-20261216-01 + EXP-20261218-01",
+  "fig2_large_pose_multibaseline": {
+    "paper_figure": "Fig. 4",
+    "columns": [
+      "GT / Ref",
+      "Wav2Lip-256",
+      "DINet",
+      "MuseTalk v1.5",
+      "LatentSync 1.6 (20-step diff.)",
+      "IPTalker Orig",
+      "PA-LoRA (Ours)"
+    ],
+    "rows": [
+      {
+        "row": 1,
+        "split": "test200",
+        "clip_id": "1zzQuzIeWHw_2",
+        "tag": "Active >45\u00b0",
+        "ytb_id": "1zzQuzIeWHw",
+        "frame_idx": 40,
+        "abs_yaw_deg": 46.26
+      },
+      {
+        "row": 2,
+        "split": "test200",
+        "clip_id": "-7mzQx0ebqk_1",
+        "tag": "Active >45\u00b0",
+        "ytb_id": "-7mzQx0ebqk",
+        "frame_idx": 87,
+        "abs_yaw_deg": 53.13
+      },
+      {
+        "row": 3,
+        "split": "gt45_ext",
+        "clip_id": "4qseBKnxIpQ_0",
+        "tag": "Dark >45\u00b0",
+        "ytb_id": "4qseBKnxIpQ",
+        "frame_idx": 83,
+        "abs_yaw_deg": 48.14
+      },
+      {
+        "row": 4,
+        "split": "gt45_ext",
+        "clip_id": "2VXcBIXh2dY_2",
+        "tag": "Active >45\u00b0",
+        "ytb_id": "2VXcBIXh2dY",
+        "frame_idx": 98,
+        "abs_yaw_deg": 46.74
+      },
+      {
+        "row": 5,
+        "split": "cross_audio",
+        "clip_id": "CA02_04FOhY5VTfY_1",
+        "tag": "Cross-Audio >45\u00b0",
+        "ytb_id": "04FOhY5VTfY",
+        "frame_idx": 26,
+        "abs_yaw_deg": 50.24
+      }
+    ],
+    "sha256": {
+      "png": "13ae1ae802a83477127cc1554c37a89b5b9439dd26bef34f699ea14c6e2ff1a3",
+      "pdf": "866171e544a2d7203776ae1ba3660a4bbf76479a4f98e8142c8e2e8347f9f627"
+    }
+  },
+  "fig3_frontal_fidelity_heatmap": {
+    "paper_figure": "Fig. 5",
+    "rows": [
+      {
+        "clip_id": "hdtf_JebHensarling0",
+        "frame_idx": 17,
+        "abs_yaw_deg": 0.29,
+        "mean_diff_nogate_vs_gt_px": 3.679,
+        "mean_diff_v2_vs_gt_px": 3.1
+      },
+      {
+        "clip_id": "hdtf_DanNewhouse",
+        "frame_idx": 116,
+        "abs_yaw_deg": 3.47,
+        "mean_diff_nogate_vs_gt_px": 6.233,
+        "mean_diff_v2_vs_gt_px": 5.609
+      },
+      {
+        "clip_id": "hdtf_DianeBlack0",
+        "frame_idx": 126,
+        "abs_yaw_deg": 7.71,
+        "mean_diff_nogate_vs_gt_px": 4.554,
+        "mean_diff_v2_vs_gt_px": 4.154
+      }
+    ],
+    "sha256": {
+      "png": "27d3be2c83a37a357b010c45f4636843fc2854f53ba19868e84ab58ce55fff6b",
+      "pdf": "995fb56cfa2967ff2a251419eed249757af1ffd108f379cfea150dd66ed7a311"
+    }
+  },
+  "fig4_ablation_large_pose": {
+    "paper_figure": "Fig. 6",
+    "rows": [
+      {
+        "row": 1,
+        "split": "test200",
+        "clip_id": "1zzQuzIeWHw_2",
+        "tag": "Active >45\u00b0",
+        "ytb_id": "1zzQuzIeWHw",
+        "frame_idx": 40,
+        "abs_yaw_deg": 46.26
+      },
+      {
+        "row": 2,
+        "split": "gt45_ext",
+        "clip_id": "4qseBKnxIpQ_0",
+        "tag": "Dark >45\u00b0",
+        "ytb_id": "4qseBKnxIpQ",
+        "frame_idx": 83,
+        "abs_yaw_deg": 48.14
+      },
+      {
+        "row": 3,
+        "split": "gt45_ext",
+        "clip_id": "2r3ddBtpQjA_7",
+        "tag": "Active >45\u00b0",
+        "ytb_id": "2r3ddBtpQjA",
+        "frame_idx": 10,
+        "abs_yaw_deg": 48.77
+      },
+      {
+        "row": 4,
+        "split": "gt45_ext",
+        "clip_id": "2VXcBIXh2dY_2",
+        "tag": "Active >45\u00b0",
+        "ytb_id": "2VXcBIXh2dY",
+        "frame_idx": 98,
+        "abs_yaw_deg": 46.74
+      }
+    ],
+    "sha256": {
+      "png": "9763282d298f74561d7905ff1e4bbc807dc652f551e524a633054058a12ef1d7",
+      "pdf": "773300a738f7d71cfd860e3f2a59212da23426c647a0a05718035caee0836710"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Large media, datasets, and third-party models (do not commit)
+*.mp4
+*.avi
+*.mov
+*.wav
+*.tar.gz
+*.zip
+datasets/
+data/
+third_party/
+weights/
+runs/
+mos_blind_eval/videos/
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

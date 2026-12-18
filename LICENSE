@@ -1,0 +1,41 @@
+PA-LoRA-IPTalker Research and Responsible Use License
+
+Copyright (c) 2026 PA-LoRA-IPTalker Authors
+
+1. Scope
+This license governs the original source code, split manifests, blind evaluation
+interface, anonymized rating logs, and LoRA/Mask4 adapter checkpoints distributed
+in this repository ("Materials").
+
+2. Permitted Use
+Permission is granted, free of charge, to use, copy, modify, and redistribute the
+Materials for non-commercial academic research, benchmarking, and reproducibility
+verification, as well as licensed post-production evaluation with explicit
+provenance disclosure, subject to the conditions below:
+  (a) Proper attribution and citation to the accompanying paper and this
+      repository must be retained in any derivative work or publication.
+  (b) This copyright and license notice must be included in all copies or
+      substantial portions of the Materials.
+
+3. Responsible Use & Restrictions
+You may NOT use the Materials or any derivative models to:
+  (a) Generate deceptive, non-consensual, defamatory, or fraudulent talking-head
+      media or impersonate any individual without informed consent.
+  (b) Circumvent provenance disclosure or watermarking in media distribution.
+  (c) Violate applicable laws or the license terms of upstream dependencies.
+
+4. Third-Party Components and Datasets
+This repository does NOT redistribute third-party code, pretrained base models,
+or raw video datasets. Users must independently obtain and comply with the
+respective licenses of:
+  - IPTalker (https://github.com/alunaticat/IPTalker)
+  - CelebV-HQ (https://celebv-hq.github.io/)
+  - HDTF (https://github.com/MRzzm/HDTF)
+  - Any optional comparison baselines (Wav2Lip, DINet, MuseTalk, LatentSync)
+
+5. Disclaimer
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+USE OF THE MATERIALS.

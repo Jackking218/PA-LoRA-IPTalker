@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>Talking-Head Blind Quality Evaluation (PA-LoRA v2 Study)</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; max-width: 1180px; margin: 20px auto; padding: 0 16px; color: #1f2937; }
+  .card { border: 1px solid #d1d5db; border-radius: 10px; padding: 16px; margin-bottom: 20px; background: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  video { width: 100%; border-radius: 6px; background: #000; }
+  .arm-box { border: 1px solid #e5e7eb; border-radius: 8px; padding: 8px; background: #f9fafb; }
+  label { display: flex; justify-content: space-between; font-size: 13px; margin: 4px 0; }
+  select { width: 72px; }
+  button { background: #b91c1c; color: #fff; border: none; padding: 10px 18px; border-radius: 6px; font-size: 15px; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>说话人像双盲主观评测 / Blind Talking-Head Quality Evaluation (24 Questions)</h1>
+<p><strong>单一同质外部盲测说明 / Protocol:</strong> 请佩戴耳机观看每题的 4 段匿名视频（A/B/C/D，顺序已逐题随机打乱），按 1–5 分（1=很差, 3=一般, 5=极好）独立评价：
+<b>口型同步 (Sync)</b>、<b>视觉自然度与口周清晰度 (Nat)</b>、<b>身份与轮廓保真 (ID)</b>。完成后点击页面底部按钮导出 JSON 结果回传。</p>
+<div class="card">
+  Evaluator ID (编号，如 EXT-01): <input id="eval_id" type="text" placeholder="EXT-01" style="padding:6px;width:180px;" />
+  <span id="prog" style="margin-left:18px;font-weight:bold;color:#b91c1c;">Progress: 0 / 24</span>
+</div>
+<div id="questions"></div>
+<div class="card">
+  <button onclick="exportJson()">导出评分 JSON / Export Ratings JSON</button>
+</div>
+<script>
+const ITEMS = [{"qid": "Q01", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q01_A.mp4", "B": "videos/Q01_B.mp4", "C": "videos/Q01_C.mp4", "D": "videos/Q01_D.mp4"}}, {"qid": "Q02", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q02_A.mp4", "B": "videos/Q02_B.mp4", "C": "videos/Q02_C.mp4", "D": "videos/Q02_D.mp4"}}, {"qid": "Q03", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q03_A.mp4", "B": "videos/Q03_B.mp4", "C": "videos/Q03_C.mp4", "D": "videos/Q03_D.mp4"}}, {"qid": "Q04", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q04_A.mp4", "B": "videos/Q04_B.mp4", "C": "videos/Q04_C.mp4", "D": "videos/Q04_D.mp4"}}, {"qid": "Q05", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q05_A.mp4", "B": "videos/Q05_B.mp4", "C": "videos/Q05_C.mp4", "D": "videos/Q05_D.mp4"}}, {"qid": "Q06", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q06_A.mp4", "B": "videos/Q06_B.mp4", "C": "videos/Q06_C.mp4", "D": "videos/Q06_D.mp4"}}, {"qid": "Q07", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q07_A.mp4", "B": "videos/Q07_B.mp4", "C": "videos/Q07_C.mp4", "D": "videos/Q07_D.mp4"}}, {"qid": "Q08", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q08_A.mp4", "B": "videos/Q08_B.mp4", "C": "videos/Q08_C.mp4", "D": "videos/Q08_D.mp4"}}, {"qid": "Q09", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q09_A.mp4", "B": "videos/Q09_B.mp4", "C": "videos/Q09_C.mp4", "D": "videos/Q09_D.mp4"}}, {"qid": "Q10", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q10_A.mp4", "B": "videos/Q10_B.mp4", "C": "videos/Q10_C.mp4", "D": "videos/Q10_D.mp4"}}, {"qid": "Q11", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q11_A.mp4", "B": "videos/Q11_B.mp4", "C": "videos/Q11_C.mp4", "D": "videos/Q11_D.mp4"}}, {"qid": "Q12", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q12_A.mp4", "B": "videos/Q12_B.mp4", "C": "videos/Q12_C.mp4", "D": "videos/Q12_D.mp4"}}, {"qid": "Q13", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q13_A.mp4", "B": "videos/Q13_B.mp4", "C": "videos/Q13_C.mp4", "D": "videos/Q13_D.mp4"}}, {"qid": "Q14", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q14_A.mp4", "B": "videos/Q14_B.mp4", "C": "videos/Q14_C.mp4", "D": "videos/Q14_D.mp4"}}, {"qid": "Q15", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q15_A.mp4", "B": "videos/Q15_B.mp4", "C": "videos/Q15_C.mp4", "D": "videos/Q15_D.mp4"}}, {"qid": "Q16", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q16_A.mp4", "B": "videos/Q16_B.mp4", "C": "videos/Q16_C.mp4", "D": "videos/Q16_D.mp4"}}, {"qid": "Q17", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q17_A.mp4", "B": "videos/Q17_B.mp4", "C": "videos/Q17_C.mp4", "D": "videos/Q17_D.mp4"}}, {"qid": "Q18", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q18_A.mp4", "B": "videos/Q18_B.mp4", "C": "videos/Q18_C.mp4", "D": "videos/Q18_D.mp4"}}, {"qid": "Q19", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q19_A.mp4", "B": "videos/Q19_B.mp4", "C": "videos/Q19_C.mp4", "D": "videos/Q19_D.mp4"}}, {"qid": "Q20", "group_hint": "Talking Portrait", "videos": {"A": "videos/Q20_A.mp4", "B": "videos/Q20_B.mp4", "C": "videos/Q20_C.mp4", "D": "videos/Q20_D.mp4"}}, {"qid": "Q21", "group_hint": "Cross-Audio Dubbing", "videos": {"A": "videos/Q21_A.mp4", "B": "videos/Q21_B.mp4", "C": "videos/Q21_C.mp4", "D": "videos/Q21_D.mp4"}}, {"qid": "Q22", "group_hint": "Cross-Audio Dubbing", "videos": {"A": "videos/Q22_A.mp4", "B": "videos/Q22_B.mp4", "C": "videos/Q22_C.mp4", "D": "videos/Q22_D.mp4"}}, {"qid": "Q23", "group_hint": "Cross-Audio Dubbing", "videos": {"A": "videos/Q23_A.mp4", "B": "videos/Q23_B.mp4", "C": "videos/Q23_C.mp4", "D": "videos/Q23_D.mp4"}}, {"qid": "Q24", "group_hint": "Cross-Audio Dubbing", "videos": {"A": "videos/Q24_A.mp4", "B": "videos/Q24_B.mp4", "C": "videos/Q24_C.mp4", "D": "videos/Q24_D.mp4"}}];
+const LABELS = ["A", "B", "C", "D"];
+const DIMS = [["sync", "Sync 口型同步"], ["nat", "Nat 视觉自然度"], ["id", "ID 身份保真"]];
+const root = document.getElementById("questions");
+ITEMS.forEach((it, idx) => {
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML = `<h3>${it.qid} (${idx+1}/24) — ${it.group_hint}</h3><div class="grid">` +
+    LABELS.map(l => `<div class="arm-box"><div><b>Video ${l}</b></div><video controls loop preload="metadata" src="${it.videos[l]}"></video>` +
+      DIMS.map(([dk, dl]) => `<label><span>${dl}</span><select data-q="${it.qid}" data-l="${l}" data-d="${dk}" onchange="updateProg()"><option value="">--</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>`).join("") +
+      `</div>`).join("") + `</div>`;
+  root.appendChild(card);
+});
+function updateProg() {
+  let done = 0;
+  ITEMS.forEach(it => {
+    const sels = document.querySelectorAll(`select[data-q="${it.qid}"]`);
+    if ([...sels].every(s => s.value !== "")) done++;
+  });
+  document.getElementById("prog").textContent = `Progress: ${done} / ${ITEMS.length}`;
+}
+function exportJson() {
+  const eid = document.getElementById("eval_id").value.trim();
+  if (!eid) { alert("Please enter Evaluator ID (e.g. EXT-01)."); return; }
+  const ratings = [];
+  let missing = 0;
+  ITEMS.forEach(it => {
+    LABELS.forEach(l => {
+      const rec = { qid: it.qid, label: l };
+      DIMS.forEach(([dk]) => {
+        const v = document.querySelector(`select[data-q="${it.qid}"][data-l="${l}"][data-d="${dk}"]`).value;
+        if (!v) missing++;
+        rec[dk] = v ? parseInt(v, 10) : null;
+      });
+      ratings.push(rec);
+    });
+  });
+  if (missing > 0 && !confirm(`There are ${missing} unrated fields. Export anyway?`)) return;
+  const blob = new Blob([JSON.stringify({ evaluator_id: eid, submitted_at: new Date().toISOString(), ratings }, null, 2)], {type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `mos_v2_${eid}.json`;
+  a.click();
+}
+</script>
+</body>
+</html>

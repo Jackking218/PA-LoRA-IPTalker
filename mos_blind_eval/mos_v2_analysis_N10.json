@@ -1,0 +1,834 @@
+{
+  "n_evaluators": 10,
+  "evaluators": [
+    "EXT-01",
+    "EXT-02",
+    "EXT-03",
+    "EXT-04",
+    "EXT-05",
+    "EXT-06",
+    "EXT-07",
+    "EXT-08",
+    "EXT-09",
+    "EXT-10"
+  ],
+  "icc": {
+    "sync": {
+      "n_targets": 96,
+      "k_raters": 10,
+      "icc_2_1": 0.8046,
+      "icc_2_k": 0.9763
+    },
+    "nat": {
+      "n_targets": 96,
+      "k_raters": 10,
+      "icc_2_1": 0.5898,
+      "icc_2_k": 0.935
+    },
+    "id": {
+      "n_targets": 96,
+      "k_raters": 10,
+      "icc_2_1": 0.5696,
+      "icc_2_k": 0.9297
+    }
+  },
+  "groups": {
+    "overall": {
+      "pa_lora_v2_s456": {
+        "sync": {
+          "mean": 2.7833,
+          "ci95": [
+            2.4625,
+            3.1251
+          ],
+          "n_clips": 24
+        },
+        "nat": {
+          "mean": 3.775,
+          "ci95": [
+            3.5958,
+            3.9417
+          ],
+          "n_clips": 24
+        },
+        "id": {
+          "mean": 4.2042,
+          "ci95": [
+            4.0208,
+            4.3917
+          ],
+          "n_clips": 24
+        }
+      },
+      "arm0_frozen_orig": {
+        "sync": {
+          "mean": 2.6375,
+          "ci95": [
+            2.3333,
+            2.9333
+          ],
+          "n_clips": 24
+        },
+        "nat": {
+          "mean": 3.6042,
+          "ci95": [
+            3.3667,
+            3.825
+          ],
+          "n_clips": 24
+        },
+        "id": {
+          "mean": 4.05,
+          "ci95": [
+            3.875,
+            4.2458
+          ],
+          "n_clips": 24
+        }
+      },
+      "musetalk_v15": {
+        "sync": {
+          "mean": 2.7125,
+          "ci95": [
+            2.3542,
+            3.075
+          ],
+          "n_clips": 24
+        },
+        "nat": {
+          "mean": 3.7375,
+          "ci95": [
+            3.55,
+            3.9125
+          ],
+          "n_clips": 24
+        },
+        "id": {
+          "mean": 4.0792,
+          "ci95": [
+            3.8833,
+            4.2792
+          ],
+          "n_clips": 24
+        }
+      },
+      "wav2lip_256": {
+        "sync": {
+          "mean": 3.3375,
+          "ci95": [
+            3.0708,
+            3.5875
+          ],
+          "n_clips": 24
+        },
+        "nat": {
+          "mean": 3.1292,
+          "ci95": [
+            2.9292,
+            3.3167
+          ],
+          "n_clips": 24
+        },
+        "id": {
+          "mean": 3.9792,
+          "ci95": [
+            3.7833,
+            4.175
+          ],
+          "n_clips": 24
+        }
+      }
+    },
+    "cross_audio_gt45": {
+      "pa_lora_v2_s456": {
+        "sync": {
+          "mean": 2.225,
+          "ci95": [
+            2.0,
+            2.525
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 3.65,
+          "ci95": [
+            3.35,
+            3.95
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.175,
+          "ci95": [
+            3.925,
+            4.6
+          ],
+          "n_clips": 4
+        }
+      },
+      "arm0_frozen_orig": {
+        "sync": {
+          "mean": 2.925,
+          "ci95": [
+            2.4,
+            3.45
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 3.65,
+          "ci95": [
+            3.3,
+            4.0
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.0,
+          "ci95": [
+            3.75,
+            4.2
+          ],
+          "n_clips": 4
+        }
+      },
+      "musetalk_v15": {
+        "sync": {
+          "mean": 2.575,
+          "ci95": [
+            1.675,
+            3.65
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 3.75,
+          "ci95": [
+            3.45,
+            4.05
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.075,
+          "ci95": [
+            3.65,
+            4.525
+          ],
+          "n_clips": 4
+        }
+      },
+      "wav2lip_256": {
+        "sync": {
+          "mean": 2.675,
+          "ci95": [
+            2.15,
+            3.2
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 2.85,
+          "ci95": [
+            2.675,
+            2.975
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 3.525,
+          "ci95": [
+            3.1,
+            3.95
+          ],
+          "n_clips": 4
+        }
+      }
+    },
+    "extreme_yaw_active": {
+      "pa_lora_v2_s456": {
+        "sync": {
+          "mean": 2.925,
+          "ci95": [
+            2.45,
+            3.4167
+          ],
+          "n_clips": 12
+        },
+        "nat": {
+          "mean": 3.6667,
+          "ci95": [
+            3.3667,
+            3.9252
+          ],
+          "n_clips": 12
+        },
+        "id": {
+          "mean": 4.0583,
+          "ci95": [
+            3.8167,
+            4.3333
+          ],
+          "n_clips": 12
+        }
+      },
+      "arm0_frozen_orig": {
+        "sync": {
+          "mean": 2.5167,
+          "ci95": [
+            2.0831,
+            2.9417
+          ],
+          "n_clips": 12
+        },
+        "nat": {
+          "mean": 3.4417,
+          "ci95": [
+            3.125,
+            3.7333
+          ],
+          "n_clips": 12
+        },
+        "id": {
+          "mean": 3.8417,
+          "ci95": [
+            3.675,
+            4.0333
+          ],
+          "n_clips": 12
+        }
+      },
+      "musetalk_v15": {
+        "sync": {
+          "mean": 2.475,
+          "ci95": [
+            2.0417,
+            2.95
+          ],
+          "n_clips": 12
+        },
+        "nat": {
+          "mean": 3.5417,
+          "ci95": [
+            3.2583,
+            3.8167
+          ],
+          "n_clips": 12
+        },
+        "id": {
+          "mean": 3.8417,
+          "ci95": [
+            3.675,
+            3.9583
+          ],
+          "n_clips": 12
+        }
+      },
+      "wav2lip_256": {
+        "sync": {
+          "mean": 3.6583,
+          "ci95": [
+            3.35,
+            3.9167
+          ],
+          "n_clips": 12
+        },
+        "nat": {
+          "mean": 3.05,
+          "ci95": [
+            2.7083,
+            3.3752
+          ],
+          "n_clips": 12
+        },
+        "id": {
+          "mean": 3.875,
+          "ci95": [
+            3.6417,
+            4.1083
+          ],
+          "n_clips": 12
+        }
+      }
+    },
+    "mid_pose_dark_dyn": {
+      "pa_lora_v2_s456": {
+        "sync": {
+          "mean": 3.4,
+          "ci95": [
+            2.9,
+            3.9
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 3.925,
+          "ci95": [
+            3.775,
+            4.0
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.125,
+          "ci95": [
+            3.95,
+            4.3
+          ],
+          "n_clips": 4
+        }
+      },
+      "arm0_frozen_orig": {
+        "sync": {
+          "mean": 3.175,
+          "ci95": [
+            2.65,
+            3.7
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 3.775,
+          "ci95": [
+            3.5,
+            4.05
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.1,
+          "ci95": [
+            3.85,
+            4.425
+          ],
+          "n_clips": 4
+        }
+      },
+      "musetalk_v15": {
+        "sync": {
+          "mean": 3.15,
+          "ci95": [
+            2.575,
+            3.825
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 3.95,
+          "ci95": [
+            3.7,
+            4.2
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.1,
+          "ci95": [
+            3.575,
+            4.725
+          ],
+          "n_clips": 4
+        }
+      },
+      "wav2lip_256": {
+        "sync": {
+          "mean": 3.325,
+          "ci95": [
+            2.7,
+            3.95
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 3.275,
+          "ci95": [
+            3.05,
+            3.5
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.025,
+          "ci95": [
+            3.9,
+            4.15
+          ],
+          "n_clips": 4
+        }
+      }
+    },
+    "near_frontal_hdtf": {
+      "pa_lora_v2_s456": {
+        "sync": {
+          "mean": 2.3,
+          "ci95": [
+            1.9,
+            3.025
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 4.075,
+          "ci95": [
+            3.675,
+            4.4
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.75,
+          "ci95": [
+            4.325,
+            5.0
+          ],
+          "n_clips": 4
+        }
+      },
+      "arm0_frozen_orig": {
+        "sync": {
+          "mean": 2.175,
+          "ci95": [
+            1.55,
+            3.025
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 3.875,
+          "ci95": [
+            2.875,
+            4.5
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.675,
+          "ci95": [
+            4.1,
+            5.0
+          ],
+          "n_clips": 4
+        }
+      },
+      "musetalk_v15": {
+        "sync": {
+          "mean": 3.125,
+          "ci95": [
+            2.15,
+            4.1
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 4.1,
+          "ci95": [
+            3.9,
+            4.25
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.775,
+          "ci95": [
+            4.4,
+            5.0
+          ],
+          "n_clips": 4
+        }
+      },
+      "wav2lip_256": {
+        "sync": {
+          "mean": 3.05,
+          "ci95": [
+            2.65,
+            3.45
+          ],
+          "n_clips": 4
+        },
+        "nat": {
+          "mean": 3.5,
+          "ci95": [
+            3.3,
+            3.65
+          ],
+          "n_clips": 4
+        },
+        "id": {
+          "mean": 4.7,
+          "ci95": [
+            4.55,
+            4.85
+          ],
+          "n_clips": 4
+        }
+      }
+    }
+  },
+  "wilcoxon_holm": {
+    "overall": {
+      "sync": {
+        "arm0_frozen_orig": {
+          "delta": 0.1458,
+          "p_raw": 0.257735,
+          "p_holm": 0.515469
+        },
+        "musetalk_v15": {
+          "delta": 0.0708,
+          "p_raw": 0.604951,
+          "p_holm": 0.604951
+        },
+        "wav2lip_256": {
+          "delta": -0.5542,
+          "p_raw": 0.010508,
+          "p_holm": 0.031523
+        }
+      },
+      "nat": {
+        "arm0_frozen_orig": {
+          "delta": 0.1708,
+          "p_raw": 0.016643,
+          "p_holm": 0.033285
+        },
+        "musetalk_v15": {
+          "delta": 0.0375,
+          "p_raw": 0.967825,
+          "p_holm": 0.967825
+        },
+        "wav2lip_256": {
+          "delta": 0.6458,
+          "p_raw": 5e-06,
+          "p_holm": 1.5e-05
+        }
+      },
+      "id": {
+        "arm0_frozen_orig": {
+          "delta": 0.1542,
+          "p_raw": 0.023371,
+          "p_holm": 0.049516
+        },
+        "musetalk_v15": {
+          "delta": 0.125,
+          "p_raw": 0.162986,
+          "p_holm": 0.162986
+        },
+        "wav2lip_256": {
+          "delta": 0.225,
+          "p_raw": 0.016505,
+          "p_holm": 0.049516
+        }
+      }
+    },
+    "cross_audio_gt45": {
+      "sync": {
+        "arm0_frozen_orig": {
+          "delta": -0.7,
+          "p_raw": 0.375,
+          "p_holm": 1.0
+        },
+        "musetalk_v15": {
+          "delta": -0.35,
+          "p_raw": 0.875,
+          "p_holm": 1.0
+        },
+        "wav2lip_256": {
+          "delta": -0.45,
+          "p_raw": 0.375,
+          "p_holm": 1.0
+        }
+      },
+      "nat": {
+        "arm0_frozen_orig": {
+          "delta": 0.0,
+          "p_raw": 1.0,
+          "p_holm": 1.0
+        },
+        "musetalk_v15": {
+          "delta": -0.1,
+          "p_raw": 0.414216,
+          "p_holm": 0.828432
+        },
+        "wav2lip_256": {
+          "delta": 0.8,
+          "p_raw": 0.125,
+          "p_holm": 0.375
+        }
+      },
+      "id": {
+        "arm0_frozen_orig": {
+          "delta": 0.175,
+          "p_raw": 0.625,
+          "p_holm": 1.0
+        },
+        "musetalk_v15": {
+          "delta": 0.1,
+          "p_raw": 0.875,
+          "p_holm": 1.0
+        },
+        "wav2lip_256": {
+          "delta": 0.65,
+          "p_raw": 0.10247,
+          "p_holm": 0.307411
+        }
+      }
+    },
+    "extreme_yaw_active": {
+      "sync": {
+        "arm0_frozen_orig": {
+          "delta": 0.4083,
+          "p_raw": 0.17627,
+          "p_holm": 0.17627
+        },
+        "musetalk_v15": {
+          "delta": 0.45,
+          "p_raw": 0.063965,
+          "p_holm": 0.156738
+        },
+        "wav2lip_256": {
+          "delta": -0.7333,
+          "p_raw": 0.052246,
+          "p_holm": 0.156738
+        }
+      },
+      "nat": {
+        "arm0_frozen_orig": {
+          "delta": 0.225,
+          "p_raw": 0.009743,
+          "p_holm": 0.020508
+        },
+        "musetalk_v15": {
+          "delta": 0.125,
+          "p_raw": 0.59206,
+          "p_holm": 0.59206
+        },
+        "wav2lip_256": {
+          "delta": 0.6167,
+          "p_raw": 0.006836,
+          "p_holm": 0.020508
+        }
+      },
+      "id": {
+        "arm0_frozen_orig": {
+          "delta": 0.2167,
+          "p_raw": 0.046283,
+          "p_holm": 0.138848
+        },
+        "musetalk_v15": {
+          "delta": 0.2167,
+          "p_raw": 0.096614,
+          "p_holm": 0.193228
+        },
+        "wav2lip_256": {
+          "delta": 0.1833,
+          "p_raw": 0.172316,
+          "p_holm": 0.193228
+        }
+      }
+    },
+    "mid_pose_dark_dyn": {
+      "sync": {
+        "arm0_frozen_orig": {
+          "delta": 0.225,
+          "p_raw": 0.125,
+          "p_holm": 0.375
+        },
+        "musetalk_v15": {
+          "delta": 0.25,
+          "p_raw": 0.875,
+          "p_holm": 1.0
+        },
+        "wav2lip_256": {
+          "delta": 0.075,
+          "p_raw": 1.0,
+          "p_holm": 1.0
+        }
+      },
+      "nat": {
+        "arm0_frozen_orig": {
+          "delta": 0.15,
+          "p_raw": 0.285049,
+          "p_holm": 0.570099
+        },
+        "musetalk_v15": {
+          "delta": -0.025,
+          "p_raw": 1.0,
+          "p_holm": 1.0
+        },
+        "wav2lip_256": {
+          "delta": 0.65,
+          "p_raw": 0.125,
+          "p_holm": 0.375
+        }
+      },
+      "id": {
+        "arm0_frozen_orig": {
+          "delta": 0.025,
+          "p_raw": 1.0,
+          "p_holm": 1.0
+        },
+        "musetalk_v15": {
+          "delta": 0.025,
+          "p_raw": 0.875,
+          "p_holm": 1.0
+        },
+        "wav2lip_256": {
+          "delta": 0.1,
+          "p_raw": 0.108809,
+          "p_holm": 0.326428
+        }
+      }
+    },
+    "near_frontal_hdtf": {
+      "sync": {
+        "arm0_frozen_orig": {
+          "delta": 0.125,
+          "p_raw": 0.317311,
+          "p_holm": 0.5
+        },
+        "musetalk_v15": {
+          "delta": -0.825,
+          "p_raw": 0.108809,
+          "p_holm": 0.326428
+        },
+        "wav2lip_256": {
+          "delta": -0.75,
+          "p_raw": 0.25,
+          "p_holm": 0.5
+        }
+      },
+      "nat": {
+        "arm0_frozen_orig": {
+          "delta": 0.2,
+          "p_raw": 0.59298,
+          "p_holm": 1.0
+        },
+        "musetalk_v15": {
+          "delta": -0.025,
+          "p_raw": 0.654721,
+          "p_holm": 1.0
+        },
+        "wav2lip_256": {
+          "delta": 0.575,
+          "p_raw": 0.25,
+          "p_holm": 0.75
+        }
+      },
+      "id": {
+        "arm0_frozen_orig": {
+          "delta": 0.075,
+          "p_raw": 0.317311,
+          "p_holm": 0.951932
+        },
+        "musetalk_v15": {
+          "delta": -0.025,
+          "p_raw": 0.317311,
+          "p_holm": 0.951932
+        },
+        "wav2lip_256": {
+          "delta": 0.05,
+          "p_raw": 1.0,
+          "p_holm": 1.0
+        }
+      }
+    }
+  }
+}

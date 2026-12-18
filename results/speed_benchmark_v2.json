@@ -1,0 +1,103 @@
+{
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "gpu_benchmarks": [
+    {
+      "label": "IPTalker_Orig",
+      "bs": 1,
+      "yaw": 45.0,
+      "luma": 120.0,
+      "frames_timed": 64,
+      "fps": 21.01,
+      "ms_per_frame": 47.61,
+      "peak_vram_allocated_mib": 587.9,
+      "peak_vram_reserved_mib": 694.0
+    },
+    {
+      "label": "PA-LoRA_v1_active",
+      "bs": 1,
+      "yaw": 45.0,
+      "luma": 120.0,
+      "frames_timed": 64,
+      "fps": 13.0,
+      "ms_per_frame": 76.94,
+      "peak_vram_allocated_mib": 626.4,
+      "peak_vram_reserved_mib": 846.0
+    },
+    {
+      "label": "PA-LoRA_v2_frontal_bypass",
+      "bs": 1,
+      "yaw": 5.0,
+      "luma": 120.0,
+      "frames_timed": 64,
+      "fps": 18.23,
+      "ms_per_frame": 54.87,
+      "peak_vram_allocated_mib": 593.9,
+      "peak_vram_reserved_mib": 698.0
+    },
+    {
+      "label": "PA-LoRA_v2_active_large_pose",
+      "bs": 1,
+      "yaw": 45.0,
+      "luma": 60.0,
+      "frames_timed": 64,
+      "fps": 11.94,
+      "ms_per_frame": 83.78,
+      "peak_vram_allocated_mib": 625.9,
+      "peak_vram_reserved_mib": 846.0
+    },
+    {
+      "label": "IPTalker_Orig",
+      "bs": 8,
+      "yaw": 45.0,
+      "luma": 120.0,
+      "frames_timed": 160,
+      "fps": 26.55,
+      "ms_per_frame": 37.67,
+      "peak_vram_allocated_mib": 3814.7,
+      "peak_vram_reserved_mib": 10550.0
+    },
+    {
+      "label": "PA-LoRA_v1_active",
+      "bs": 8,
+      "yaw": 45.0,
+      "luma": 120.0,
+      "frames_timed": 160,
+      "fps": 16.72,
+      "ms_per_frame": 59.8,
+      "peak_vram_allocated_mib": 4079.2,
+      "peak_vram_reserved_mib": 13648.0
+    },
+    {
+      "label": "PA-LoRA_v2_frontal_bypass",
+      "bs": 8,
+      "yaw": 5.0,
+      "luma": 120.0,
+      "frames_timed": 160,
+      "fps": 26.24,
+      "ms_per_frame": 38.11,
+      "peak_vram_allocated_mib": 3820.6,
+      "peak_vram_reserved_mib": 10554.0
+    },
+    {
+      "label": "PA-LoRA_v2_active_large_pose",
+      "bs": 8,
+      "yaw": 45.0,
+      "luma": 60.0,
+      "frames_timed": 160,
+      "fps": 16.56,
+      "ms_per_frame": 60.38,
+      "peak_vram_allocated_mib": 4078.6,
+      "peak_vram_reserved_mib": 13648.0
+    }
+  ],
+  "cpu_frontend_benchmark": {
+    "clips_benchmarked": 12,
+    "frames_benchmarked": 952,
+    "pnp_smooth_ms_per_frame": 0.148,
+    "cpam_v2_ms_per_frame": 1.579,
+    "dyn_ref_para_ms_per_frame": 2.78,
+    "local_paste_ms_per_frame": 3.338,
+    "total_cpu_frontend_ms_per_frame": 7.845,
+    "cpu_frontend_fps": 127.46
+  }
+}
